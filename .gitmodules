@@ -1,0 +1,6 @@
+[submodule "cv64"]
+	path = cv64
+	url = https://github.com/RevoSucks/cv64.git
+[submodule "CV64Syms"]
+	path = CV64Syms
+	url = https://github.com/RevoSucks/CV64Syms.git
