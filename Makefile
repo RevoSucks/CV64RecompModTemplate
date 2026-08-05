@@ -22,7 +22,7 @@ WARNFLAGS := -Wall -Wextra -Wno-incompatible-library-redeclaration -Wno-unused-p
              -Wno-missing-braces -Wno-unsupported-floating-point-opt -Werror=section
 CFLAGS   := $(ARCHFLAGS) $(WARNFLAGS) -D_LANGUAGE_C -nostdinc -ffunction-sections
 CPPFLAGS := -nostdinc -D_LANGUAGE_C -DMIPS -DGBI_DOWHILE -DF3DEX_GBI -DTARGET_N64 -I include \
-			-I bm64tsa/include -I bm64tsa/src -I bm64tsa/include/libc -I bm64tsa/include/libultra
+			-I cv64/include -I cv64/src -I cv64/include/ultra64 -I cv64/include/game
 LDFLAGS  := -nostdlib -T $(LDSCRIPT) -Map $(BUILD_DIR)/mod.map --unresolved-symbols=ignore-all --emit-relocs -e 0 --no-nmagic -gc-sections
 
 rwildcard = $(foreach d,$(wildcard $(1:=/*)),$(call rwildcard,$d,$2) $(filter $(subst *,%,$2),$d))
